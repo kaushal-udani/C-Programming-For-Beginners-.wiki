@@ -21,14 +21,23 @@ You may define any valid identifier as a macro, even if it is a C keyword. The p
 
 Following Are Different Types of "MACRO DEFINITION"
  
-• Object-like Macros	  	
+• Object-like Macros
+	  	
 • Function-like Macros	
-• Macro Arguments	  	
-• Stringizing 	
-• Concatenation	  	
-• Variadic Macros	  	
-• Predefined Macros	  	
-• Undefining and Redefining Macros	  	
-• Directives Within Macro Arguments	  	
+
+• Macro Arguments
+	  	
+• Stringizing 
+	
+• Concatenation	 
+ 	
+• Variadic Macros	
+  	
+• Predefined Macros	
+  	
+• Undefining and Redefining Macros	
+  	
+• Directives Within Macro Arguments	
+  	
 • Macro Pitfalls
 *******************************************************************************************************
