@@ -26,8 +26,6 @@ Following Are Different Types of "MACRO DEFINITION"
 Example : #define BUFFER_SIZE 1024
 	  	
 • Function-like Macros	
->> "You can also define macros whose use looks like a function call. These are called function-like macros."
-Example : #define lang_init()  c_init()  	
 • Macro Arguments	  	
 • Stringizing 	
 • Concatenation	  	
@@ -37,37 +35,3 @@ Example : #define lang_init()  c_init()
 • Directives Within Macro Arguments	  	
 • Macro Pitfalls
 *******************************************************************************************************
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
