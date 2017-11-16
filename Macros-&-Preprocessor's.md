@@ -21,10 +21,7 @@ You may define any valid identifier as a macro, even if it is a C keyword. The p
 
 Following Are Different Types of "MACRO DEFINITION"
  
-• Object-like Macros
->> "An object-like macro is a simple identifier which will be replaced by a code fragment."
-Example : #define BUFFER_SIZE 1024
-	  	
+• Object-like Macros	  	
 • Function-like Macros	
 • Macro Arguments	  	
 • Stringizing 	
